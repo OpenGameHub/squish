@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Squish</title>
+  <meta name="theme-color" content="#0f4c4a">
+  <meta name="description" content="Trap jellies, turn their colour and pop them all. Free puzzle game, no ads.">
+  <link rel="icon" href="src/icon.png">
+  <link rel="apple-touch-icon" href="src/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+  :root {
+    --ink: #d9f5ec; --title: #ffe27a; --panel: #f3fff9; --panel-ink: #0f4c4a; --shade: #0a3533; --accent: #ffe27a; --accent-ink: #4a3500; --focus: #ffffff; --danger: #c8323c; --veil: rgba(4, 30, 29, .72); --star: #b07800;
+    --bg: radial-gradient(circle at 12% 18%, rgba(255,255,255,.07) 0 46px, transparent 47px), radial-gradient(circle at 90% 30%, rgba(255,255,255,.05) 0 70px, transparent 71px), radial-gradient(circle at 8% 82%, rgba(255,255,255,.05) 0 84px, transparent 85px), radial-gradient(circle at 86% 90%, rgba(255,255,255,.07) 0 38px, transparent 39px), linear-gradient(#17706b, #0b3b3a);
+  }
+  #menu h1 span { color: #ff5d6c; text-shadow: 0 4px 0 #a81f31, 0 8px 0 #6b0f1d; animation: squash 2.6s ease-in-out infinite; transform-origin: bottom; }
+  #menu h1 span:nth-child(2) { color: #ffc22e; text-shadow: 0 4px 0 #c27c00, 0 8px 0 #7a4d00; animation-delay: .1s; }
+  #menu h1 span:nth-child(3) { color: #3fb4ff; text-shadow: 0 4px 0 #0f75b8, 0 8px 0 #0a4a7d; animation-delay: .2s; }
+  #menu h1 span:nth-child(4) { color: #7ddb4f; text-shadow: 0 4px 0 #42991a, 0 8px 0 #28640c; animation-delay: .3s; }
+  #menu h1 span:nth-child(5) { color: #c58bff; text-shadow: 0 4px 0 #8547c9, 0 8px 0 #552092; animation-delay: .4s; }
+  #menu h1 span:nth-child(6) { animation-delay: .5s; }
+  @keyframes squash { 0%, 60%, 100% { transform: none; } 15% { transform: scale(1.12, .8); } 30% { transform: scale(.94, 1.1); } 45% { transform: scale(1.03, .97); } }
+  @media (prefers-reduced-motion: reduce) { #menu h1 span { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="src/audio.js"></script>
+  <script src="src/plays.js"></script>
+  <script src="src/kit.js"></script>
+  <script src="src/rules.js"></script>
+  <script src="src/levels.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>
